@@ -2,8 +2,8 @@
    CONFIG: change names and messages here
    ===================================================== */
 const CONFIG = {
-  password: ["ammu"],          // any of these opens the page (not case sensitive)
-  herName:  "Ammu",
+  password: ["pokkie"],          // any of these opens the page (not case sensitive)
+  herName:  "pokkie",
   yourName: "I",               // <-- put YOUR name here
 
   loginTitle:  "A special surprise 🔒",
@@ -15,19 +15,19 @@ const CONFIG = {
     "Hmm, that's not it 🤨",
     "Is that all you know about me? 😜",
     "Think a little harder 💭",
-    "Wait... are you really Ammu? 🕵️"
+    "Wait... are you really pokkie? 🕵️"
   ],
 
   // Story lines, typed one by one. big:true makes a line larger.
   story: [
-    { t: "Hi Ammu 💖", big: true },
+    { t: "Hi pokkie 💖", big: true },
     { t: "The password is right. So you do know me." },
     { t: "There's something I've wanted to tell you for a long time." },
     { t: "Every time I try, the words go missing. So I made this page instead." },
     { t: "So here goes... 🥹", big: true }
   ],
 
-  askTitle: "Ammu, will you be with me, always?",
+  askTitle: "pokkie, will you be with me, always?",
   askText:  "For tea, for rain, and for every good and bad day in between.",
   yesBtn:   "Yes, always 💖",
   noBtn:    "No",
