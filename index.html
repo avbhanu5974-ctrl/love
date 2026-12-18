@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For Ammu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <main class="stage">
+
+    <!-- 1. Login -->
+    <section class="panel on" id="login">
+      <div class="lock beat" aria-hidden="true">🔐</div>
+      <h1 id="loginTitle"></h1>
+      <p id="loginText"></p>
+      <div class="field">
+        <input id="pw" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Password">
+        <button class="eye" id="eye" type="button" aria-label="Show password">👁️</button>
+      </div>
+      <button class="primary" id="unlock"></button>
+      <div class="err" id="err" aria-live="polite"></div>
+      <div class="sub" id="hintText"></div>
+    </section>
+
+    <!-- 2. Story -->
+    <section class="panel" id="story">
+      <div id="lines" aria-live="polite"></div>
+      <button class="skip" id="skip">Skip</button>
+    </section>
+
+    <!-- 3. The question -->
+    <section class="panel" id="ask">
+      <div class="lock beat" aria-hidden="true">💍</div>
+      <h1 id="askTitle"></h1>
+      <p id="askText"></p>
+      <div class="row" id="row">
+        <button class="primary" id="yes"></button>
+        <button class="no" id="no"></button>
+      </div>
+      <div class="hint" id="hint" aria-live="polite"></div>
+    </section>
+
+    <!-- 4. Yes! -->
+    <section class="panel" id="done">
+      <div class="lock beat" aria-hidden="true">💖</div>
+      <div class="final" id="doneTitle"></div>
+      <p id="doneText"></p>
+      <a class="wa" id="wa" target="_blank" rel="noopener"></a>
+      <div class="sub" id="doneSmall"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
